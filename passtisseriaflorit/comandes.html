@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastiseria Can Florit</title>
+    <link rel="icon" href="img/logo.png">
+    <link rel="stylesheet" href="estil.css">
+</head>
+    <header>
+        <img src="img/logo.png" alt="Logotip Can Florit">
+        <nav>
+            <a href="index.html">Inici</a>
+            <a href="productes.html">Productes</a>
+            <a href="comandes.html">Comandar</a>
+            <a href="contacte.html">Contacte</a>
+        </nav>
+    </header>
+        <main>
+            <form action="https://httpbin.org/post" method="POST">
+                <fieldset>
+                    <legend>Fes la teva comanda</legend>
+                    <label>Quins productes vols?</label>
+                    <input type="checkbox" id="productes" name="productes" required>
+                    <label for="productes"> Ensaïmades</label>
+                    <input type="checkbox" id="productes" name="productes" required>
+                    <label for="productes"> Pastís</label>
+                </fieldset>
+            </form>
+        </main>

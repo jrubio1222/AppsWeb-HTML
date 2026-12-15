@@ -16,22 +16,49 @@
         <a href="contacte.html">Contacte</a>
     </nav>
 </header>
+
 <body>
     <main>
         <h1>Demanar cita</h1>
-    <form action="https://httpbin.org/get">
-        <label for="nom">Nom i Llinatges</label>
-        <input type="text" id="nom" name="nom">
+        <form action="https://httpbin.org/post" method="POST">
+            <fieldset>
+                <legend>Les teves dades</legend>
+                <label for="nom">Nom i Llinatges</label>
+                <input type="text" id="nom" placeholder="Nom i cognom" name="nom">
 
-        <label for="correu">Correu electronic</label>
-        <input type="email" id="correu" name="correu">
-        <label for="tel">Telèfon</label>
-        <input type="tel" id="tel" name="tel">
-        <p><button type="submit">Enviar</button></p>
-    </form>
+                <label for="correu">Correu electronic</label>
+                <input type="email" id="correu" placeholder="exemple@exemple.com" name="correu">
+                <label for="tel">Telèfon</label>
+                <input type="tel" id="tel" placeholder="971000000" name="tel">
+            </fieldset>
+            <fieldset>
+                <legend>La cita</legend>
+                <label for="servei">Servei</label>
+                <select id="servei" name="servei">
+                    <option value="renda">Declaració de la renda</option>
+                    <option value="autònom">Alta d'autònom</option>
+                    <option value="nomines">Nòmines</option>
+                    <option value="combtabilitat">Combtabilitat d'empreses</option>
+                </select>
+                <label for="data">Dia</label>
+                <input type="date" id="data" name="data" min="2027-01-07" required>
+                <p>Com vols la cita?</p>
+                <input type="radio" id="presencial" name="modalitat" value="presencial" checked>
+                <label for="presencial">A l'oficina</label>
+                <input type="radio" id="telefonica" name="modalitat" value="telefon">
+                <label for="telefonica">Per telèfon</label>
+                <label for="comentaris">Comentaris</label>
+                <textarea id="comentaris" name="comentaris" rows="3" maxlength="300"></textarea>
+            </fieldset>
+            <p><input type="checkbox" id="privacitat" name="privacitat" required>
+                <label for="privacitat"> Acceptes les polítiques de privacitat?</label>
+            </p>
+            <p><button type="submit">Enviar</button></p>
+        </form>
     </main>
     <footer>
         <p>Gestoria Sa Plaça, plaça des Mercat, 3, Manacor</p>
     </footer>
-    </body>
-    </html>
+</body>
+
+</html>
