@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ca">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,24 +8,42 @@
     <link rel="icon" href="img/logo.png">
     <link rel="stylesheet" href="estil.css">
 </head>
-    <header>
-        <img src="img/logo.png" alt="Logotip Can Florit">
-        <nav>
-            <a href="index.html">Inici</a>
-            <a href="productes.html">Productes</a>
-            <a href="comandes.html">Comandar</a>
-            <a href="contacte.html">Contacte</a>
-        </nav>
-    </header>
-        <main>
-            <form action="https://httpbin.org/post" method="POST">
-                <fieldset>
-                    <legend>Fes la teva comanda</legend>
-                    <label>Quins productes vols?</label>
-                    <input type="checkbox" id="productes" name="productes" required>
-                    <label for="productes"> Ensaïmades</label>
-                    <input type="checkbox" id="productes" name="productes" required>
-                    <label for="productes"> Pastís</label>
-                </fieldset>
-            </form>
-        </main>
+<header>
+    <img src="img/logo.png" alt="Logotip Can Florit">
+    <nav>
+        <a href="index.html">Inici</a>
+        <a href="productes.html">Productes</a>
+        <a href="comandes.html">Comandar</a>
+        <a href="contacte.html">Contacte</a>
+    </nav>
+</header>
+<main>
+    <form action="https://httpbin.org/post" method="POST">
+        <fieldset>
+            <legend>Dades Personals</legend>
+            <label for="nom">Nom i Llinatges</label>
+            <input type="text" id="nom" placeholder="Nom i cognom" name="nom" required>
+            <label for="correu">Correu electronic</label>
+            <input type="email" id="correu" placeholder="exemple@exemple.com" name="correu" required>
+            <label for="tel">Telèfon</label>
+            <input type="tel" id="tel" placeholder="971000000" name="tel" required>
+            <label for="dir">Direcció</label>
+            <input type="text" id="dir" name="direccio" placeholder="Carrer Espanya, 09, Manacor, 07500" required>
+            <label for="data">Data</label>
+            <input type="date" id="data" name="data" required>
+        </fieldset>
+        <fieldset>
+            <legend>Fes la teva comanda</legend>
+            <label>Quins productes vols?</label>
+            <input type="checkbox" id="productes" name="ensaimada">
+            <label for="productes"> Ensaimada</label>
+            <p><input type="checkbox" id="productes" name="pastis">
+                <label for="productes"> Pastís</label>
+            </p>
+            <p><input type="checkbox" id="productes" name="beguda">
+                <label for="productes"> Beguda</label>
+            </p>
+        </fieldset>
+        <button type="submit">Enviar</button>
+    </form>
+</main>
